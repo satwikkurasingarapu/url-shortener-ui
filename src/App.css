@@ -1,0 +1,5 @@
+/* App level styles (kept minimal as layouts and components handle their own CSS) */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

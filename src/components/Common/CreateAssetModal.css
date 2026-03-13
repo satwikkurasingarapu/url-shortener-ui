@@ -1,0 +1,75 @@
+@import '../../pages/Home/Home.css';
+
+.create-asset-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 210;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(5, 7, 12, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.create-asset-modal {
+  position: relative;
+  width: min(100%, 780px);
+  max-height: min(90vh, 860px);
+  overflow: auto;
+  border-radius: 28px;
+  padding: 28px;
+  background: linear-gradient(180deg, rgba(14, 18, 28, 0.98) 0%, rgba(19, 24, 34, 0.98) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 24px 90px rgba(0, 0, 0, 0.45);
+}
+
+.create-asset-header {
+  margin-bottom: 20px;
+  padding-right: 52px;
+}
+
+.create-asset-header h3 {
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.create-asset-header p {
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.create-asset-modal .creator-card {
+  padding: 0;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}
+
+.create-asset-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .create-asset-backdrop {
+    padding: 12px;
+  }
+
+  .create-asset-modal {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .create-asset-header {
+    padding-right: 40px;
+  }
+}
