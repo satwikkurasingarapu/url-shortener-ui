@@ -1,14 +1,17 @@
 import axios from 'axios';
 
-const url = {
-  prod: "https://refused-travesti-committee-them.trycloudflare.com",
-  dev: "http://localhost:8080"
-}
 
-const env = "prod";
+const urls = {
+  prod: "https://tinyurl-api.satwik.site",
+  dev: "http://localhost:8080"
+};
+
+// Access the environment variable
+// Use import.meta.env for Vite or process.env for CRA
+const currentEnv = import.meta.env?.VITE_APP_ENV || "prod";
 
 const apiClient = axios.create({
-  baseURL: url[env],
+  baseURL: urls[currentEnv],
   withCredentials: true,
   headers: {
     'Content-Type': 'application/json',
@@ -16,7 +19,8 @@ const apiClient = axios.create({
 });
 
 export const getBaseUrl = () => {
-  return url[env];
+  return urls[currentEnv];
 };
+
 
 export default apiClient;
