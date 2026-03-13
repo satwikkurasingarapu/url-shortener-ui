@@ -1,1 +1,0 @@
-const s="http://localhost:8080",r=t=>`${s.replace(/\/$/,"")}/${t}`,a=t=>t.title||t.shortCode||"Untitled link",i=t=>t?new Intl.DateTimeFormat("en-IN",{dateStyle:"medium",timeStyle:"short"}).format(new Date(t)):"Not set",c=t=>{if(!t)return!1;const e=new Date(t).getTime(),n=Date.now(),o=10080*60*1e3;return e>n&&e-n<=o};export{a,i as f,r as g,c as i};

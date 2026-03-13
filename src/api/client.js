@@ -1,11 +1,11 @@
 import axios from 'axios';
 
 const url = {
-  prod: "https://territories-peterson-plan-shaved.trycloudflare.com",
+  prod: "https://refused-travesti-committee-them.trycloudflare.com",
   dev: "http://localhost:8080"
 }
 
-const env = "dev";
+const env = "prod";
 
 const apiClient = axios.create({
   baseURL: url[env],
